@@ -71,10 +71,10 @@
 <!-- ===================== РУССКИЙ ===================== -->
 <section class="locale" id="ru" lang="ru">
   <h1>Политика конфиденциальности</h1>
-  <p class="meta">Дата вступления в силу: 1 декабря 2026 г.</p>
+  <p class="meta">Дата вступления в силу: 16 декабря 2026 г.</p>
 
   <div class="summary">
-    <p><strong>Коротко:</strong> Wordmory не собирает, не передаёт и не продаёт ваши данные. Приложение не требует регистрации, не подключается к интернету и не содержит рекламы или аналитики. Всё, что вы создаёте в приложении, хранится только на вашем устройстве.</p>
+    <p><strong>Коротко:</strong> Wordmory не требует регистрации. Ваши карточки, переводы и прогресс обучения хранятся только на вашем устройстве, и разработчик их не получает. Приложение показывает рекламу через Google AdMob. Для этого AdMob собирает некоторые данные об устройстве, например рекламный идентификатор (подробнее в разделе 5). Мы не продаём ваши данные.</p>
   </div>
 
   <h2>1. О приложении</h2>
@@ -87,53 +87,52 @@
     <li>прогресс обучения: статус карточек, результаты ответов, история занятий и статистика;</li>
     <li>настройки напоминаний: дни недели и время.</li>
   </ul>
-  <p>Приложение <strong>не собирает</strong> имя, адрес электронной почты, номер телефона, геолокацию, контакты, фото, идентификаторы устройства или рекламные идентификаторы.</p>
+  <p>Разработчик <strong>не собирает</strong> ваше имя, адрес электронной почты, номер телефона, контакты или фото. Данные об устройстве, которые нужны для показа рекламы, собирает сервис Google AdMob. Они описаны в разделе 5.</p>
 
   <h2>3. Где хранятся данные</h2>
-  <p>Все данные хранятся локально в памяти вашего устройства. У Приложения нет доступа к интернету, нет серверов и нет учётных записей, поэтому разработчик не получает ваши данные и не имеет к ним доступа.</p>
+  <p>Ваши карточки, переводы, прогресс и настройки хранятся локально в памяти вашего устройства. У Приложения нет собственных серверов и учётных записей, поэтому разработчик не получает эти данные и не имеет к ним доступа. Приложение подключается к интернету только для загрузки и показа рекламы.</p>
 
   <h2>4. Передача данных третьим лицам</h2>
-  <p>Приложение не передаёт данные третьим лицам. В нём нет рекламы, аналитики, трекеров и сторонних SDK, которые собирают данные.</p>
+  <p>Разработчик не передаёт и не продаёт ваши данные. Единственный сторонний сервис в Приложении — рекламный SDK Google AdMob, который самостоятельно собирает данные об устройстве, как описано в разделе 5. Других сервисов аналитики или трекеров в Приложении нет.</p>
 
-  <h2>5. Резервное копирование Android</h2>
+  <h2>5. Реклама (Google AdMob)</h2>
+  <p>Приложение показывает рекламу через сервис Google AdMob. Для показа и измерения рекламы, а также для предотвращения мошенничества AdMob может собирать и обрабатывать данные устройства: рекламный идентификатор Android, IP-адрес, приблизительное местоположение по IP, сведения об устройстве и операционной системе, а также данные о взаимодействии с рекламой. Эти данные передаются в Google в зашифрованном виде и обрабатываются в соответствии с <a href="https://policies.google.com/privacy">политикой конфиденциальности Google</a>; подробнее — в статье <a href="https://policies.google.com/technologies/partner-sites">«Как Google использует данные с сайтов и приложений партнёров»</a>.</p>
+  <p>Пользователям из Европейской экономической зоны, Великобритании и Швейцарии при первом запуске показывается запрос согласия. Изменить выбор можно в настройках Приложения. Отключить персонализированную рекламу или сбросить рекламный идентификатор можно в настройках Android: «Google» → «Реклама».</p>
+  <p>Ваши карточки, переводы и прогресс обучения в рекламные сервисы не передаются.</p>
+
+  <h2>6. Резервное копирование Android</h2>
   <p>Если на вашем устройстве включено резервное копирование Android (например, в Google Диск), система может сохранить данные Приложения в вашей резервной копии и восстановить их на новом устройстве. Эту функцию предоставляют Google и производитель устройства, а не Приложение. Ею можно управлять в настройках устройства. Обработка таких данных регулируется политикой конфиденциальности Google.</p>
 
-  <h2>6. Разрешения</h2>
+  <h2>7. Разрешения</h2>
   <ul>
     <li><strong>Уведомления</strong> (POST_NOTIFICATIONS) — чтобы показывать напоминания о занятиях, которые вы настроили. Запрашивается только при включении напоминаний.</li>
     <li><strong>Точные будильники</strong> (SCHEDULE_EXACT_ALARM) — чтобы напоминание приходило в выбранное время.</li>
     <li><strong>Запуск после перезагрузки</strong> (RECEIVE_BOOT_COMPLETED) — чтобы восстановить расписание напоминаний после перезагрузки устройства.</li>
+    <li><strong>Доступ к интернету и состоянию сети</strong> (INTERNET, ACCESS_NETWORK_STATE) — чтобы загружать и показывать рекламу.</li>
+    <li><strong>Рекламный идентификатор</strong> (AD_ID) — используется сервисом Google AdMob для показа и измерения рекламы.</li>
   </ul>
   <p>Буфер обмена используется только тогда, когда вы сами вставляете в Приложение текст для импорта слов.</p>
 
-  <!-- ВКЛЮЧИТЬ, КОГДА ПОДКЛЮЧИТЕ ADMOB: уберите этот комментарий вокруг блока ниже,
-       исправьте пункты «Коротко», 3 и 4 (там сказано, что интернета и рекламы нет) и обновите дату.
-  <h2>Реклама (Google AdMob)</h2>
-  <p>Приложение показывает рекламу через сервис Google AdMob. Для показа и измерения рекламы, а также для предотвращения мошенничества AdMob может собирать и обрабатывать данные устройства: рекламный идентификатор Android, IP-адрес, приблизительное местоположение по IP, сведения об устройстве и операционной системе, а также данные о взаимодействии с рекламой. Эти данные обрабатывает Google в соответствии со своей <a href="https://policies.google.com/privacy">политикой конфиденциальности</a>; подробнее — в статье <a href="https://policies.google.com/technologies/partner-sites">«Как Google использует данные с сайтов и приложений партнёров»</a>.</p>
-  <p>Пользователям из Европейской экономической зоны, Великобритании и Швейцарии при первом запуске показывается запрос согласия. Изменить выбор можно в настройках Приложения. Отключить персонализированную рекламу или сбросить рекламный идентификатор можно в настройках Android: «Google» → «Реклама».</p>
-  <p>Ваши карточки, переводы и прогресс обучения в рекламные сервисы не передаются.</p>
-  -->
+  <h2>8. Хранение и удаление данных</h2>
+  <p>Данные хранятся, пока вы пользуетесь Приложением. Вы можете удалить отдельные карточки и группы внутри Приложения. Чтобы удалить все данные, очистите данные Приложения в настройках Android или удалите Приложение. Сроки хранения данных, собранных Google AdMob, определяются политикой конфиденциальности Google.</p>
 
-  <h2>7. Хранение и удаление данных</h2>
-  <p>Данные хранятся, пока вы пользуетесь Приложением. Вы можете удалить отдельные карточки и группы внутри Приложения. Чтобы удалить все данные, очистите данные Приложения в настройках Android или удалите Приложение.</p>
+  <h2>9. Дети</h2>
+  <p>Разработчик не собирает персональные данные ни у каких пользователей, включая детей. Данные, необходимые для показа рекламы, обрабатывает Google AdMob, как описано в разделе 5.</p>
 
-  <h2>8. Дети</h2>
-  <p>Приложение не собирает персональные данные ни у каких пользователей, включая детей.</p>
-
-  <h2>9. Изменения политики</h2>
+  <h2>10. Изменения политики</h2>
   <p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой вступления в силу. Если в Приложении появятся функции, которые обрабатывают данные иначе, мы опишем это здесь до их выпуска.</p>
 
-  <h2>10. Контакты</h2>
+  <h2>11. Контакты</h2>
   <p>По вопросам о конфиденциальности пишите на <a href="mailto:nnspecter@gmail.com">nnspecter@gmail.com</a>.</p>
 </section>
 
 <!-- ===================== ENGLISH ===================== -->
 <section class="locale" id="en" lang="en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: December 1, 2026</p>
+  <p class="meta">Effective date: December 16, 2026</p>
 
   <div class="summary">
-    <p><strong>In short:</strong> Wordmory does not collect, share or sell your data. The app requires no account, does not connect to the internet and contains no ads or analytics. Everything you create in the app stays on your device.</p>
+    <p><strong>In short:</strong> Wordmory requires no account. Your cards, translations and learning progress stay on your device, and the developer never receives them. The App shows ads through Google AdMob, which collects some device data, such as the advertising ID, to do so (see section 5). We do not sell your data.</p>
   </div>
 
   <h2>1. About the app</h2>
@@ -146,43 +145,42 @@
     <li>learning progress: card status, answer results, study history and statistics;</li>
     <li>reminder settings: days of the week and time.</li>
   </ul>
-  <p>The App <strong>does not collect</strong> your name, email address, phone number, location, contacts, photos, device identifiers or advertising identifiers.</p>
+  <p>The developer <strong>does not collect</strong> your name, email address, phone number, contacts or photos. Device data needed to show ads is collected by Google AdMob, as described in section 5.</p>
 
   <h2>3. Where data is stored</h2>
-  <p>All data is stored locally on your device. The App has no internet access, no servers and no accounts, so the developer never receives or has access to your data.</p>
+  <p>Your cards, translations, progress and settings are stored locally on your device. The App has no servers of its own and no accounts, so the developer never receives or has access to this data. The App connects to the internet only to load and show ads.</p>
 
   <h2>4. Sharing with third parties</h2>
-  <p>The App does not share data with third parties. It contains no advertising, analytics, trackers or third-party SDKs that collect data.</p>
+  <p>The developer does not share or sell your data. The only third-party service in the App is the Google AdMob advertising SDK, which collects device data on its own as described in section 5. The App contains no other analytics services or trackers.</p>
 
-  <h2>5. Android backup</h2>
+  <h2>5. Advertising (Google AdMob)</h2>
+  <p>The App shows ads through Google AdMob. To serve and measure ads and prevent fraud, AdMob may collect and process device data: the Android advertising ID, IP address, approximate location derived from IP, device and operating system information, and ad interaction data. This data is sent to Google encrypted in transit and processed under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+  <p>Users in the European Economic Area, the UK and Switzerland are asked for consent on first launch and can change their choice in the App’s settings. You can opt out of personalized ads or reset your advertising ID in Android settings: “Google” → “Ads”.</p>
+  <p>Your cards, translations and learning progress are never shared with advertising services.</p>
+
+  <h2>6. Android backup</h2>
   <p>If Android backup is enabled on your device (for example, to Google Drive), the system may include the App’s data in your backup and restore it on a new device. This feature is provided by Google and your device manufacturer, not by the App, and you can control it in your device settings. Such data is handled under Google’s Privacy Policy.</p>
 
-  <h2>6. Permissions</h2>
+  <h2>7. Permissions</h2>
   <ul>
     <li><strong>Notifications</strong> (POST_NOTIFICATIONS) — to show the study reminders you set up. Requested only when you turn reminders on.</li>
     <li><strong>Exact alarms</strong> (SCHEDULE_EXACT_ALARM) — so reminders arrive at the time you chose.</li>
     <li><strong>Run at startup</strong> (RECEIVE_BOOT_COMPLETED) — to restore your reminder schedule after the device restarts.</li>
+    <li><strong>Internet and network state</strong> (INTERNET, ACCESS_NETWORK_STATE) — to load and show ads.</li>
+    <li><strong>Advertising ID</strong> (AD_ID) — used by Google AdMob to serve and measure ads.</li>
   </ul>
   <p>The clipboard is used only when you paste text into the App yourself to import words.</p>
 
-  <!-- ENABLE WHEN ADMOB IS ADDED: remove this comment wrapper, fix "In short", sections 3 and 4
-       (they say there is no internet and no ads) and update the effective date.
-  <h2>Advertising (Google AdMob)</h2>
-  <p>The App shows ads through Google AdMob. To serve and measure ads and prevent fraud, AdMob may collect and process device data: the Android advertising ID, IP address, approximate location derived from IP, device and operating system information, and ad interaction data. This data is processed by Google under its <a href="https://policies.google.com/privacy">Privacy Policy</a>; see also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
-  <p>Users in the European Economic Area, the UK and Switzerland are asked for consent on first launch and can change their choice in the App’s settings. You can opt out of personalized ads or reset your advertising ID in Android settings: “Google” → “Ads”.</p>
-  <p>Your cards, translations and learning progress are never shared with advertising services.</p>
-  -->
+  <h2>8. Retention and deletion</h2>
+  <p>Data is kept for as long as you use the App. You can delete individual cards and groups inside the App. To delete all data, clear the App’s data in Android settings or uninstall the App. Retention of data collected by Google AdMob is governed by Google’s Privacy Policy.</p>
 
-  <h2>7. Retention and deletion</h2>
-  <p>Data is kept for as long as you use the App. You can delete individual cards and groups inside the App. To delete all data, clear the App’s data in Android settings or uninstall the App.</p>
+  <h2>9. Children</h2>
+  <p>The developer does not collect personal data from any users, including children. Data needed to show ads is processed by Google AdMob as described in section 5.</p>
 
-  <h2>8. Children</h2>
-  <p>The App does not collect personal data from any users, including children.</p>
-
-  <h2>9. Changes to this policy</h2>
+  <h2>10. Changes to this policy</h2>
   <p>If this policy changes, the new version will be published on this page with a new effective date. If the App gains features that handle data differently, we will describe them here before they are released.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>For privacy questions, email <a href="mailto:nnspecter@gmail.com">nnspecter@gmail.com</a>.</p>
 </section>
 
